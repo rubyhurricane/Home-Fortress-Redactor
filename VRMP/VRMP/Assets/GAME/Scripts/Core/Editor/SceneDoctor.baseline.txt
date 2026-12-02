@@ -1,0 +1,161 @@
+# SceneDoctor baseline: issues already known and accepted. One key per line.
+# Regenerate from the Scene Doctor window ("Accept all as known"). Delete a line to make that issue count again.
+EnumOutOfRange|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/[ ceiling ] TOOLS/[ FLOOR Tool ]  (3)|ButtonFloorTool|_tool
+EnumOutOfRange|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/[ floor ] TOOLS/[ FLOOR Tool ]  (3)|ButtonFloorTool|_tool
+EnumOutOfRange|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/[ floor ] TOOLS/[ FloorStorey ] AddBelow|ButtonFloorStorey|_action
+EnumOutOfRange|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/[ ceiling ] TOOLS/[ FLOOR Tool ]  (3)|ButtonFloorTool|_tool
+EnumOutOfRange|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/[ floor ] TOOLS/[ FLOOR Tool ]  (3)|ButtonFloorTool|_tool
+EventTarget|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/Left buttons/Button ROOM LAYOUT реальні|Button|m_OnClick.m_PersistentCalls.m_Calls[0]
+EventTarget|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/Left buttons/Button ROOM LAYOUT реальні|Button|m_OnClick.m_PersistentCalls.m_Calls[0]
+NullReference|Assets/GAME/1_Game.unity|- Navigation -|NavigationController|_leftListener
+NullReference|Assets/GAME/1_Game.unity|- Navigation -|NavigationController|_rightListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/Builder`s/BuildManager|BuildManager|_listener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/Builder`s/ColumnBuilder|ColumnBuilder|_previewPrefab
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/Builder`s/ParallelepipedBuilder|ParallelepipedBuilder|_previewPrefab
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/Builder`s/WallBuilder|WallBuilder|_previewPrefab
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/CancelOrDeleteController|CancelOrDeleteController|_listener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/CeilingController|CeilingController|_leftListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/CeilingController|CeilingController|_rightListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/DollhouseViewController|DollhouseViewController|_leftListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/DollhouseViewController|DollhouseViewController|_rightListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/DollhouseViewController|DollhouseViewController|_worldPivot
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/FloorController|FloorController|_leftListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/FloorController|FloorController|_rightListener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/GroupController|GroupController|_listener
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/HandRaycaster|HandRaycaster|_leftLine
+NullReference|Assets/GAME/1_Game.unity|- Scripts -/HandRaycaster|HandRaycaster|_rightLine
+NullReference|Assets/GAME/1_Game.unity|Radial Debug Point|RaycastDecorHighlight|_debugPoint
+NullReference|Assets/GAME/1_Game.unity|XR Origin (XR Rig)/Camera Offset/Bamiko_1.1.0_hends_only|AvatarBoneFollow|_bindings.Array.data[0].Target
+NullReference|Assets/GAME/1_Game.unity|XR Origin (XR Rig)/Camera Offset/Bamiko_1.1.0_hends_only|AvatarBoneFollow|_bindings.Array.data[1].Target
+NullReference|Assets/GAME/1_Game.unity|XR Origin (XR Rig)/Camera Offset/Left Controller|HandPoseAnimator|_listener
+NullReference|Assets/GAME/1_Game.unity|XR Origin (XR Rig)/Camera Offset/Right Controller|HandPoseAnimator|_listener
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/Builder`s/BuildManager|BuildManager|_listener
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/Builder`s/ColumnBuilder|ColumnBuilder|_previewPrefab
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/Builder`s/ParallelepipedBuilder|ParallelepipedBuilder|_previewPrefab
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/Builder`s/WallBuilder|WallBuilder|_previewPrefab
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/CancelOrDeleteController|CancelOrDeleteController|_listener
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/FloorController|FloorController|_leftListener
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/FloorController|FloorController|_rightListener
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/GroupController|GroupController|_listener
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/HandRaycaster|HandRaycaster|_leftLine
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/HandRaycaster|HandRaycaster|_rightLine
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/RoomPositioner|RoomPositioner|_worldPivot
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/RoomSaveManager|RoomSaveManager|_floor
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/ToolModeRules|ToolModeButtonGate|_gates.Array.data[0].ExceptPhysical.Array.data[0]
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/ToolModeRules|ToolModeButtonGate|_gates.Array.data[0].ExceptPhysical.Array.data[1]
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/ToolModeRules|ToolModeButtonGate|_gates.Array.data[1].ExceptPhysical.Array.data[0]
+NullReference|Assets/GAME/prefabs/- Scripts -.prefab|- Scripts -/ToolModeRules|ToolModeButtonGate|_gates.Array.data[1].ExceptPhysical.Array.data[1]
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[віртуальні]/Button Build|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build (1)|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build COLLUM|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build WALL|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build box|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/- [ Canvas ] MEIN -.prefab|- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[ігрові]/Button Build WALL|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/Button Build.prefab|Button Build|BlockMenuButton|_block
+NullReference|Assets/GAME/prefabs/Player/Button Build.prefab|Button Build|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/KONTROLLDER_UI.prefab|KONTROLLDER_UI|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/KONTROLLDER_UI.prefab|KONTROLLDER_UI|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/KONTROLLDER_UI.prefab|KONTROLLDER_UI|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/KONTROLLDER_UI.prefab|KONTROLLDER_UI|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/KONTROLLDER_UI.prefab|KONTROLLDER_UI|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/KONTROLLDER_UI.prefab|KONTROLLDER_UI|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[віртуальні]/Button Build|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build (1)|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build COLLUM|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build WALL|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build box|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[реальні]/Button Build|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[ігрові]/Button Boots|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[ігрові]/Button Build Air Portal|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[ігрові]/Button Build Spawner|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[ main ] Buttons/-- MAIN/[ main ] ROOM LAYOUT/[ігрові]/Button Build WALL (1)|BlockMenuButton|_buildManager
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|_imageHand
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[0].image
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[1].image
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[2].image
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[3].image
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[4].image
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[5].image
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT/pivot/- [ Canvas ] MEIN -/[TUTORIAL]|HintsLayoutController|_twoHandedPanel
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_L|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_R|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (1)|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble/KONTROLLDER_UI_L (2)|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|_imageHand
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[0].image
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[0].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[1].image
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[1].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[2].image
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[2].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[3].image
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[3].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[4].image
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[4].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[5].image
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]/Frame/KONTROLLDER_UI_doble|InputHintsController|hintSetsPerMode.Array.data[5].textMesh
+NullReference|Assets/GAME/prefabs/Player/[TUTORIAL].prefab|[TUTORIAL]|HintsLayoutController|_twoHandedPanel
+NullReference|Assets/GAME/prefabs/Player/_PlayerAvatar_.prefab|_PlayerAvatar_/LeftHand|GrabHand|_listener
+NullReference|Assets/GAME/prefabs/Player/_PlayerAvatar_.prefab|_PlayerAvatar_/RightHand|GrabHand|_listener
+NullReference|Assets/GAME/prefabs/XR Origin (XR Rig).prefab|XR Origin (XR Rig)/Camera Offset/Bamiko_1.1.0_hends_only|AvatarBoneFollow|_bindings.Array.data[0].Target
+NullReference|Assets/GAME/prefabs/XR Origin (XR Rig).prefab|XR Origin (XR Rig)/Camera Offset/Bamiko_1.1.0_hends_only|AvatarBoneFollow|_bindings.Array.data[1].Target
+NullReference|Assets/GAME/prefabs/XR Origin (XR Rig).prefab|XR Origin (XR Rig)/Camera Offset/Left Controller|HandPoseAnimator|_listener
+NullReference|Assets/GAME/prefabs/XR Origin (XR Rig).prefab|XR Origin (XR Rig)/Camera Offset/Right Controller|HandPoseAnimator|_listener
+ZeroButDefaultIsNonZero|Assets/GAME/1_Game.unity|- World Pivot -/- CeilingSystem -|CeilingSystem|_ceilingLayer
+ZeroButDefaultIsNonZero|Assets/GAME/1_Game.unity|XR Origin (XR Rig)/Camera Offset/Left Controller/PHX_Buttons_Pivot/PhysicalButton|PhysicalButton|m_Enabled
+ZeroButDefaultIsNonZero|Assets/GAME/prefabs/Player/[ Hend menu ] Left.prefab|[ Hend menu ] Left/ROTATION_PIVOT|FaceCamera|_axisWeights.x
+ZeroButDefaultIsNonZero|Assets/GAME/prefabs/XR Origin (XR Rig).prefab|XR Origin (XR Rig)/Camera Offset/Left Controller/PHX_Buttons_Pivot/PhysicalButton|PhysicalButton|m_Enabled
+ZeroButDefaultIsNonZero|Assets/GAME/prefabs/buid/[ OpeningMarker ].prefab|[ OpeningMarker ]|ResizeProfile|AllowRotation
+ZeroButDefaultIsNonZero|Assets/GAME/prefabs/buid/[ OpeningMarker ].prefab|[ OpeningMarker ]|ResizeProfile|MinusX
+ZeroButDefaultIsNonZero|Assets/GAME/prefabs/buid/[ OpeningMarker ].prefab|[ OpeningMarker ]|ResizeProfile|PlusX

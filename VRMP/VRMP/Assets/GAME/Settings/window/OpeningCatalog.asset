@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d31f96aa5e78ee4db62261ddda11219, type: 3}
+  m_Name: OpeningCatalog
+  m_EditorClassIdentifier: 
+  Openings:
+  - {fileID: 11400000, guid: 3e5772020c1d47144bd2a94e4559523e, type: 2}
+  - {fileID: 11400000, guid: c372adcd1de543f4a80b27aed563864d, type: 2}

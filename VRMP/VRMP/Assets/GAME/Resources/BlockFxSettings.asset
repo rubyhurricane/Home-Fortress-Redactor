@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15a5faa05b30ac419e8baa78ab88471, type: 3}
+  m_Name: BlockFxSettings
+  m_EditorClassIdentifier: 
+  AudioMinDistance: 0.3
+  AudioMaxDistance: 8
+  PitchJitter: 0.05
+  Clone:
+    Clip: {fileID: 8300000, guid: 21ae0b8acb034ca49b6cee4da10878ac, type: 3}
+    Volume: 0.8
+    StartColor: {r: 0.93333334, g: 0.79607844, b: 0.9019608, a: 1}
+    EndColor: {r: 0.9764706, g: 0.9764706, b: 0.9764706, a: 1}
+    Lifetime: {x: 0.25, y: 0.4}
+    Speed: {x: 0.05, y: 0.2}
+    Gravity: 0
+    Density: 40
+    MinCount: 16
+    MaxCount: 120
+    SizeRange: {x: 0.015, y: 0.04}
+  Delete:
+    Clip: {fileID: 8300000, guid: 0cf8a73813d274741b23df8990051100, type: 3}
+    Volume: 0.8
+    StartColor: {r: 0.84705883, g: 0.25882354, b: 0.07450981, a: 1}
+    EndColor: {r: 0.12941177, g: 0.11764706, b: 0.28627452, a: 1}
+    Lifetime: {x: 0.3, y: 0.45}
+    Speed: {x: 0.02, y: 0.1}
+    Gravity: 0.3
+    Density: 40
+    MinCount: 16
+    MaxCount: 120
+    SizeRange: {x: 0.015, y: 0.04}
+  BuildStep:
+    Clip: {fileID: 8300000, guid: a5eb2b101b99c3e49b9aee46d117f167, type: 3}
+    Volume: 0.8
+  Rotate:
+    Clip: {fileID: 8300000, guid: 0fc2a7c905d098048a12ad6edeab6614, type: 3}
+    Volume: 0.6
+  RotateStepDegrees: 15
+  Invalid:
+    Clip: {fileID: 8300000, guid: fa6210a6d5f52b24f8dde6c3a875da8f, type: 3}
+    Volume: 0.8
+  SavePress:
+    Clip: {fileID: 8300000, guid: 94afc18c4c15cb74dafe3d64c28941c7, type: 3}
+    Volume: 0.8
+  Saved:
+    Clip: {fileID: 8300000, guid: b69eef4161094bf4e90122dee2af9fc1, type: 3}
+    Volume: 0.8

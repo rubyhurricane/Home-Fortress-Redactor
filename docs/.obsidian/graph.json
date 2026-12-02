@@ -1,0 +1,8 @@
+{
+  "colorGroups": [
+    { "query": "tag:#review", "color": { "a": 1, "rgb": 14701138 } },
+    { "query": "tag:#architecture", "color": { "a": 1, "rgb": 5431378 } },
+    { "query": "tag:#module", "color": { "a": 1, "rgb": 2201331 } },
+    { "query": "tag:#generated", "color": { "a": 1, "rgb": 9807270 } }
+  ]
+}
